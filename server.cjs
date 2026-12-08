@@ -8,3 +8,4 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).on('error', () => { res.writeHead(500); res.end('Could not read index.html'); }).pipe(res);
 });
 server.listen(8000, '127.0.0.1', () => console.log('TeacherMind AI: http://localhost:8000 (Ctrl+C тоқтату үшін)'));
+
